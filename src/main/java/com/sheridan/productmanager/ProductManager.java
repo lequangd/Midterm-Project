@@ -10,7 +10,7 @@ package com.sheridan.productmanager;
  */
 public class ProductManager {
 
-    public static void main(String[] args) {
-        System.out.println("Hello World!");
+    public double calculateDiscount(double price, double percentage) {
+        return price * (percentage / 100.0);
     }
 }
